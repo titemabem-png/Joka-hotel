@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://titemabem-png.github.io/Joka-hotel/sitemap.xml
